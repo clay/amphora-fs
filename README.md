@@ -7,7 +7,7 @@ Utility functions for working with the file system in Clay. This module will ass
 
 # Installation
 
-Node 26.12.1 or later.
+Node 26.15.1 or later.
 
 ```
 npm install --save amphora-fs
